@@ -236,7 +236,7 @@ BlackthornGym_Text_ClairIntroText:
     .string "I am CLAIR.\p"
     .string "The world's best dragon master.\p"
     .string "I can hold my own against even the\n"
-    .string "POKéMON LEAGUE's ELITE FOUR.\p"
+    .string "POKÉMON LEAGUE's ELITE FOUR.\p"
     .string "Do you still want to take me on?\p"
     .string "…Fine. Let's do it!\p"
     .string "As a GYM LEADER, I will use my full\n"
@@ -250,7 +250,7 @@ BlackthornGym_Text_ClairWinText:
 BlackthornGym_Text_ClairText_GoToDragonsDen:
     .string "I won't admit this.\p"
     .string "I may have lost, but you're still\n"
-    .string "not ready for the POKéMON LEAGUE.\p"
+    .string "not ready for the POKÉMON LEAGUE.\p"
     .string "I know. You should take the dragon-\n"
     .string "user challenge.\p"
     .string "Behind this GYM is a place called\n"
@@ -276,13 +276,13 @@ BlackthornGym_Text_ClairText_DescribeTM:
 
 BlackthornGym_Text_ClairText_League:
     .string "What's the matter?\p"
-    .string "Aren't you headed to the POKéMON\n"
+    .string "Aren't you headed to the POKÉMON\n"
     .string "LEAGUE?\p"
     .string "Don't you know where it is?\p"
     .string "From here, go to NEW BARK TOWN.\p"
     .string "Then SURF east. The route there is\n"
     .string "very tough.\p"
-    .string "Don't you dare lose at the POKéMON\n"
+    .string "Don't you dare lose at the POKÉMON\n"
     .string "LEAGUE!\p"
     .string "If you do, I'll feel even worse\n"
     .string "about having lost to you!\p"
@@ -310,14 +310,14 @@ BlackthornGym_Text_ClairRematchDefeatText:
 
 BlackthornGym_Text_CooltrainermCodySeenText:
     .string "I just got access to use DRAGON-\n"
-    .string "type POKéMON!$"
+    .string "type POKÉMON!$"
 
 BlackthornGym_Text_CooltrainermCodyBeatenText:
     .string "Rats! If only I had a DRAGONITE!$"
 
 BlackthornGym_Text_CooltrainermCodyAfterBattleText:
     .string "Members of our dragon-user clan\n"
-    .string "can use dragon POKéMON only after\l"
+    .string "can use dragon POKÉMON only after\l"
     .string "our MASTER allows it.$"
 
 BlackthornGym_Text_CooltrainerfFranSeenText:
@@ -336,7 +336,7 @@ BlackthornGym_Text_CooltrainermPaulSeenText:
     .string "I'll show you how tough they are!$"
 
 BlackthornGym_Text_CooltrainermPaulBeatenText:
-    .string "My dragon POKéMON lost?$"
+    .string "My dragon POKÉMON lost?$"
 
 BlackthornGym_Text_CooltrainermPaulAfterBattleText:
     .string "LANCE told you that he'd like to\n"
@@ -355,7 +355,7 @@ BlackthornGym_Text_CooltrainermMikeAfterBattleText:
     .string "Thanks for showing me!$"
 
 BlackthornGym_Text_CooltrainerfLolaSeenText:
-    .string "Dragons are sacred POKéMON.\p"
+    .string "Dragons are sacred POKÉMON.\p"
     .string "They are full of life energy.\p"
     .string "If you're not serious, you won't\n"
     .string "be able to beat them.$"
@@ -412,10 +412,10 @@ BlackthornGym_Text_GuideGotoDragonsDen:
 
 BlackthornGym_Text_GuideWinText:
     .string "You were great to beat CLAIR!\p"
-    .string "All that's left is the POKéMON\n"
+    .string "All that's left is the POKÉMON\n"
     .string "LEAGUE challenge.\p"
     .string "You're on the way to becoming the\n"
-    .string "POKéMON CHAMPION!$"
+    .string "POKÉMON CHAMPION!$"
 
 
 BlackthornGym_EventScript_Statue::
@@ -433,9 +433,9 @@ BlackthornGym_EventScript_Statue2::
 	end
 
 BlackthornGym_Text_GymStatue:
-	.string "BLACKTHORN CITY POKéMON GYM$"
+	.string "BLACKTHORN CITY POKÉMON GYM$"
 
 BlackthornGym_Text_GymStatueCertified:
-	.string "BLACKTHORN CITY POKéMON GYM\p"
+	.string "BLACKTHORN CITY POKÉMON GYM\p"
 	.string "CLAIR'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"

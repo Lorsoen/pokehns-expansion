@@ -72,7 +72,7 @@ UnionCave_1F_EventScript_Item_Awakening::
 
 UnionCave_1F_Text_HikerRussellSeen:
 	.string "You're headed to AZALEA, are you?\p"
-	.string "Let my POKéMON see if you are good\n"
+	.string "Let my POKÉMON see if you are good\n"
 	.string "enough to battle.$"
 
 UnionCave_1F_Text_HikerRussellBeaten:
@@ -80,20 +80,20 @@ UnionCave_1F_Text_HikerRussellBeaten:
 
 UnionCave_1F_Text_HikerRussellAfter:
 	.string "All right, then! I've decided.\p"
-	.string "I'm not leaving until my POKéMON\n"
+	.string "I'm not leaving until my POKÉMON\n"
 	.string "get tougher!$"
 
 UnionCave_1F_Text_PokemaniacLarrySeen:
 	.string "I roam far and wide in search of\n"
-	.string "POKéMON.\p"
-	.string "Are you looking for POKéMON too?\p"
+	.string "POKÉMON.\p"
+	.string "Are you looking for POKÉMON too?\p"
 	.string "Then you're my collecting rival!$"
 
 UnionCave_1F_Text_PokemaniacLarryBeaten:
-	.string "Ugh. My poor POKéMON…$"
+	.string "Ugh. My poor POKÉMON…$"
 
 UnionCave_1F_Text_PokemaniacLarryAfter:
-	.string "Sometimes, you can hear POKéMON\n"
+	.string "Sometimes, you can hear POKÉMON\n"
 	.string "roars from deep inside the cave.$"
 
 UnionCave_1F_Text_HikerDanielSeen:
@@ -106,11 +106,11 @@ UnionCave_1F_Text_HikerDanielBeaten:
 UnionCave_1F_Text_HikerDanielAfter:
 	.string "I was conned into buying a\n"
 	.string "SLOWPOKETAIL.\p"
-	.string "I feel sorry for the poor POKéMON.$"
+	.string "I feel sorry for the poor POKÉMON.$"
 
 UnionCave_1F_Text_FirebreatherBillSeen:
 	.string "ZUBAT's SUPERSONIC keeps confusing\n"
-	.string "my POKéMON.\p"
+	.string "my POKÉMON.\p"
 	.string "I'm seriously upset about that!$"
 
 UnionCave_1F_Text_FirebreatherBillBeaten:
@@ -122,12 +122,12 @@ UnionCave_1F_Text_FirebreatherBillAfter:
 
 UnionCave_1F_Text_FirebreatherRaySeen:
 	.string "If it's light, a cave isn't scary.\p"
-	.string "If you're strong, POKéMON aren't\n"
+	.string "If you're strong, POKÉMON aren't\n"
 	.string "scary.$"
 
 UnionCave_1F_Text_FirebreatherRayBeaten:
 	.string "FLASH!$"
 
 UnionCave_1F_Text_FirebreatherRayAfter:
-	.string "It's my POKéMON's fire that lights\n"
+	.string "It's my POKÉMON's fire that lights\n"
 	.string "up this cave.$"

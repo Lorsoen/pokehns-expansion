@@ -80,13 +80,13 @@ VermilionCity_FanClub_EventScript_Bayleef::
 
 
 PokemonFanClub_Text_Chairman_Intro:
-	.string "I'm the CHAIRMAN of the POKéMON\n"
+	.string "I'm the CHAIRMAN of the POKÉMON\n"
 	.string "FAN CLUB.\p"
-	.string "I've raised over 150 POKéMON.\p"
+	.string "I've raised over 150 POKÉMON.\p"
 	.string "I'm very fussy when it comes to\n"
-	.string "POKéMON.\p"
+	.string "POKÉMON.\p"
 	.string "Did you visit just to hear about\n"
-	.string "my POKéMON?$"
+	.string "my POKÉMON?$"
 
 PokemonFanClub_Text_Chairman_Rapidash:
 	.string "Good! Then listen up!\p"
@@ -111,15 +111,15 @@ PokemonFanClub_Text_Chairman_Gift:
 
 PokemonFanClub_Text_Chairman_Candy:
 	.string "It's a RARE CANDY that makes\n"
-	.string "POKéMON stronger.\p"
-	.string "I prefer making my POKéMON\n"
+	.string "POKÉMON stronger.\p"
+	.string "I prefer making my POKÉMON\n"
 	.string "stronger by battling, so you\l"
 	.string "can have it.$"
 
 PokemonFanClub_Text_Chairman_MoreTales:
 	.string "Hello, {PLAYER}!\p"
 	.string "Did you come see me about my\n"
-	.string "POKéMON again?\p"
+	.string "POKÉMON again?\p"
 	.string "No? Oh… I had more tales to\n"
 	.string "tell…$"
 
@@ -129,7 +129,7 @@ PokemonFanClub_Text_Chairman_Disappointed:
 
 PokemonFanClub_Text_Receptionist:
 	.string "Our CHAIRMAN is very vocal when\n"
-	.string "it comes to POKéMON…$"
+	.string "it comes to POKÉMON…$"
 
 @=Clefairy=Guy=========================================================================================================
 PokemonFanClub_Text_ClefairyGuy_Adorable:

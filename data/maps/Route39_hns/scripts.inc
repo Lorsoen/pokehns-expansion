@@ -134,7 +134,7 @@ Route39_EventScript_BaobaIntro::
 
 Route39_Text_ChooseLegend::
 	.string "BAOBA: GOOD HEAVENS! Did that\n"
-	.string "shadow belong to a POKéMON?\p"
+	.string "shadow belong to a POKÉMON?\p"
 	.string "Did you get a good look at it?\n"
 	.string "I can't tell what color it was...$"
 
@@ -142,7 +142,7 @@ Route39_Text_BaobaIntro::
 	.string "How strange...\p"
 	.string "...Ohh!\n"
 	.string "What you are holding is...\l"
-	.string "what they call... a POKéDEX!\p"
+	.string "what they call... a POKÉDEX!\p"
 	.string "Haven't seen one of those in ages.\p"
 	.string "My name is BAOBA!\n"
 	.string "I used to run a SAFARI ZONE in\l"
@@ -241,13 +241,13 @@ Route39_EventScript_Eugene::
 
 Route39_Text_SailorEugeneSeen:
 	.string "I just got back to OLIVINE.\p"
-	.string "So how about a POKéMON battle?$"
+	.string "So how about a POKÉMON battle?$"
 
 Route39_Text_SailorEugeneBeaten:
 	.string "Awaaargh!$"
 
 Route39_Text_SailorEugeneAfter:
-	.string "My POKéMON were caught and\n"
+	.string "My POKÉMON were caught and\n"
 	.string "raised overseas.\p"
 	.string "They're my companions on\n"
 	.string "those long voyages.$"
@@ -305,8 +305,8 @@ Route39_EventScript_Ruth::
 	end
 
 Route39_Text_PokefanFRuthSeen:
-	.string "Such darling POKéMON.\p"
-	.string "Let's show our POKéMON\n"
+	.string "Such darling POKÉMON.\p"
+	.string "Let's show our POKÉMON\n"
 	.string "together at the same time.$"
 
 Route39_Text_PokefanFRuthBeaten:
@@ -314,7 +314,7 @@ Route39_Text_PokefanFRuthBeaten:
 
 Route39_Text_PokefanFRuthAfter:
 	.string "Do you know about baby\n"
-	.string "POKéMON?\p"
+	.string "POKÉMON?\p"
 	.string "I bet they're just adorable!$"
 
 Route39_EventScript_Norman::
@@ -324,14 +324,14 @@ Route39_EventScript_Norman::
 
 Route39_Text_PsychicNormanSeen:
 	.string "Let me see what your\n"
-	.string "POKéMON are capable of.$"
+	.string "POKÉMON are capable of.$"
 
 Route39_Text_PsychicNormanBeaten:
-	.string "Ooh, your POKéMON have\n"
+	.string "Ooh, your POKÉMON have\n"
 	.string "potential.$"
 
 Route39_Text_PsychicNormanAfter:
-	.string "You know how POKéMON have\n"
+	.string "You know how POKÉMON have\n"
 	.string "different abilities?\p"
 	.string "People are like that too.\n"
 	.string "Everyone has different\l"
@@ -392,8 +392,8 @@ Route39_EventScript_Sign3::
 Route39_Text_TrainerTips:
 	.string "TRAINER TIPS\p"
 	.string "Use HEADBUTT on trees to shake\n"
-	.string "POKéMON out.\p"
-	.string "Different kinds of POKéMON\n"
+	.string "POKÉMON out.\p"
+	.string "Different kinds of POKÉMON\n"
 	.string "drop out of trees.\p"
 	.string "Use HEADBUTT on any tree\n"
 	.string "you see!$"

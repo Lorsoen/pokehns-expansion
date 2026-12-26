@@ -266,7 +266,7 @@ NewSinjoh_Text_SpringsSage:
 	.string "tourists alike.$"
 NewSinjoh_Text_SpringsSageAfter:
 	.string "Things have been better since\n"
-	.string "the legendary POKéMON were quelled.\p"
+	.string "the legendary POKÉMON were quelled.\p"
 	.string "Balance has returned to SINJOH.$"
 
 NewSinjoh_EventScript_Sage2::

@@ -314,8 +314,8 @@ BattleFrontier_BattlePikeLobby_Text_WhichChallengeMode_hns:
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLv50_hns:
 	.string "I beg your pardon, but…\p"
 	.string "You do not have three eligible\n"
-	.string "POKéMON for the Battle Choice event.\p"
-	.string "You must have three different POKéMON\n"
+	.string "POKÉMON for the Battle Choice event.\p"
+	.string "You must have three different POKÉMON\n"
 	.string "of Level 50 or less to enter.\p"
 	.string "They also must be holding different\n"
 	.string "kinds of items.\p"
@@ -328,15 +328,15 @@ BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsEnd_hns:
 BattleFrontier_BattlePikeLobby_Text_NotEnoughValidMonsLvOpen_hns:
 	.string "I beg your pardon, but…\p"
 	.string "You do not have three eligible\n"
-	.string "POKéMON for the Battle Choice event.\p"
+	.string "POKÉMON for the Battle Choice event.\p"
 	.string "You must have three different\n"
-	.string "POKéMON to enter.\p"
+	.string "POKÉMON to enter.\p"
 	.string "They also must be holding different\n"
 	.string "kinds of items.\p"
 	.string "EGGS{STR_VAR_1}.$"
 
 BattleFrontier_BattlePikeLobby_Text_PleaseChooseThreeMons_hns:
-	.string "Please choose the three POKéMON\n"
+	.string "Please choose the three POKÉMON\n"
 	.string "you wish to enter in the challenge…$"
 
 BattleFrontier_BattlePikeLobby_Text_SaveBeforeChallenge_hns:
@@ -404,7 +404,7 @@ BattleFrontier_BattlePikeLobby_Text_NeverHadToBattleTrainer_hns:
 BattleFrontier_BattlePikeLobby_Text_ThinkAbilitiesUsefulHere_hns:
 	.string "Listen! Listen!\p"
 	.string "Don't you think that the special\n"
-	.string "abilities of POKéMON will be useful\l"
+	.string "abilities of POKÉMON will be useful\l"
 	.string "here?$"
 
 @ Unused
@@ -427,12 +427,12 @@ BattleFrontier_BattlePikeLobby_Text_ExplainPokenavBagRules_hns:
 
 BattleFrontier_BattlePikeLobby_Text_ExplainHeldItemRules_hns:
 	.string "During a Battle Choice challenge,\n"
-	.string "any BERRY or HERB held by POKéMON\l"
+	.string "any BERRY or HERB held by POKÉMON\l"
 	.string "will be effective only once.$"
 
 BattleFrontier_BattlePikeLobby_Text_ExplainMonOrderRules_hns:
 	.string "During a Battle Choice challenge,\n"
-	.string "the sequence of POKéMON cannot be\l"
+	.string "the sequence of POKÉMON cannot be\l"
 	.string "changed.\p"
 	.string "The sequence must be set before\n"
 	.string "starting your challenge.$"

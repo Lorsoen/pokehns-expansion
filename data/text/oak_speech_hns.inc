@@ -1,28 +1,28 @@
 gText_Oak_Welcome::
 	.string "Hi! Sorry to keep you waiting!\p"
-	.string "Welcome to the world of POKéMON!\p"
+	.string "Welcome to the world of POKÉMON!\p"
 	.string "My name is OAK.\p"
-	.string "People call me the POKéMON\n"
+	.string "People call me the POKÉMON\n"
 	.string "PROFESSOR.\p"
 	.string "$"
 
 gText_Oak_Pokemon::
-	.string "This is what we call a “POKéMON.”\p"
+	.string "This is what we call a “POKÉMON.”\p"
 	.string "\n"
 	.string "$"
 
 gText_Oak_MainSpeech::
 	.string "This world is widely inhabited by\n"
-	.string "creatures known as POKéMON.\p"
-	.string "People and POKéMON live together,\n"
+	.string "creatures known as POKÉMON.\p"
+	.string "People and POKÉMON live together,\n"
 	.string "by supporting each other.\p"
-	.string "Some people play with POKéMON,\n"
+	.string "Some people play with POKÉMON,\n"
 	.string "some battle with them. \p"
 	.string "But we don't know everything about\n"
-	.string "POKéMON yet. \p"
+	.string "POKÉMON yet. \p"
 	.string "There are still many mysteries\n"
 	.string "to solve. That's why I study\l"
-	.string "POKéMON every day.\p"
+	.string "POKÉMON every day.\p"
 	.string "$"
 
 gText_Oak_AndYouAre::
@@ -56,6 +56,6 @@ gText_Oak_AreYouReady::
 	.string "You'll face fun times and tough\n"
 	.string "challenges.\p"
 	.string "A world of dreams and adventures\n"
-	.string "with POKéMON awaits! Let's go!\p"
+	.string "with POKÉMON awaits! Let's go!\p"
 	.string "I'll be seeing you later!\p"
 	.string "$"

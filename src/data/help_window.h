@@ -18,7 +18,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("Information: More Options"),
         .desc = COMPOUND_STRING("The clock can be changed from any\n"
-                                "POKéMON CENTER with no penalty.\n"
+                                "POKÉMON CENTER with no penalty.\n"
                                 "Make sure to check your BAG's KEY ITEMS\n"
                                 "and your OPTIONS MENU for even more\n"
                                 "ways to customize your experience.\n"
@@ -47,10 +47,10 @@ const struct HelpWindow gHelpWindowInfo[] =
     {
         .header = COMPOUND_STRING("OPTIONAL BONUS CONTENT: TELEPORTER"),
         .desc = COMPOUND_STRING("The TELEPORTER can PERMANENTLY change\n"
-                                "POKéMON into their GALARIAN forms.\n"
+                                "POKÉMON into their GALARIAN forms.\n"
                                 "GALARIAN forms are NOT required\n"
                                 "for story progression or\n"
-                                "NATIONAL POKéDEX completion.\n"
+                                "NATIONAL POKÉDEX completion.\n"
                             ),
         .headerFont = FONT_NORMAL,
         .descFont = FONT_NORMAL,
@@ -62,7 +62,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("This NPC grants access to optional\n"
                                 "bonus content: SINJOH.\n"
                                 "It is NOT required for story\n"
-                                "or NATIONAL POKéDEX completion.\n"
+                                "or NATIONAL POKÉDEX completion.\n"
                                 "\n"
                                 "It's just a bonus. If you want it."
                             ),
@@ -76,7 +76,7 @@ const struct HelpWindow gHelpWindowInfo[] =
         .desc = COMPOUND_STRING("This NPC grants access to optional\n"
                                 "bonus content: ISLES.\n"
                                 "It is NOT required for story\n"
-                                "or NATIONAL POKéDEX completion.\n"
+                                "or NATIONAL POKÉDEX completion.\n"
                                 "\n"
                                 "It's just a bonus. If you want it."
                             ),
@@ -86,7 +86,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     },
     [HELP_DAYCARE1_WINDOW] =
     {
-        .header = COMPOUND_STRING("BABY POKéMON ABILITIES"),
+        .header = COMPOUND_STRING("BABY POKÉMON ABILITIES"),
         .desc = COMPOUND_STRING("PICHU's ability is STATIC.\n"
                                 "CLEFFA's ability is CUTE CHARM.\n"
                                 "IGGLYBUFF's ability is CUTE CHARM.\n"
@@ -101,7 +101,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     },
     [HELP_DAYCARE2_WINDOW] =
     {
-        .header = COMPOUND_STRING("BABY POKéMON TYPES"),
+        .header = COMPOUND_STRING("BABY POKÉMON TYPES"),
         .desc = COMPOUND_STRING("PICHU is ELECTRIC type.\n"
                                 "CLEFFA is NORMAL type.\n"
                                 "IGGLYBUFF is NORMAL type.\n"
@@ -116,7 +116,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     },
     [HELP_DAYCARE3_WINDOW] =
     {
-        .header = COMPOUND_STRING("BABY POKéMON CRIES"),
+        .header = COMPOUND_STRING("BABY POKÉMON CRIES"),
         .desc = COMPOUND_STRING("PICHU says WAAAH.\n"
                                 "CLEFFA says EEK.\n"
                                 "IGGLYBUFF says LALALA.\n"
@@ -131,7 +131,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     },
     [HELP_DAYCARE4_WINDOW] =
     {
-        .header = COMPOUND_STRING("BABY POKéMON ACTIONS"),
+        .header = COMPOUND_STRING("BABY POKÉMON ACTIONS"),
         .desc = COMPOUND_STRING("PICHU likes to PLAY all day.\n"
                                 "CLEFFA LOOKS at the moon.\n"
                                 "IGGLYBUFF puts them to SLEEP.\n"
@@ -164,7 +164,7 @@ const struct HelpWindow gHelpWindowInfo[] =
     [HELP_GOLD_POKEBLOCK_WINDOW] =
     {
         .header = COMPOUND_STRING("FEEDERS: GOLD POKéBLOCKS"),
-        .desc = COMPOUND_STRING("GOLD POKéBLOCKS attract POKéMON with\n"
+        .desc = COMPOUND_STRING("GOLD POKéBLOCKS attract POKÉMON with\n"
                                 "5 perfect IVs. Flavor determines which\n"
                                 "IV is not perfect.\n"
                                 "SPICY: no SP.ATK    DRY:    no ATTACK\n"

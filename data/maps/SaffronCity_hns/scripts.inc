@@ -127,7 +127,7 @@ SaffronCity_Text_CooltrainerM:
 
 SaffronCity_Text_CooltrainerF:
 	.string "This is SILPH CO., famous for\n"
-	.string "POKéMON merchandise.\p"
+	.string "POKÉMON merchandise.\p"
 	.string "In the past, TEAM ROCKET wanted\n"
 	.string "the company because of that.$"
 
@@ -165,9 +165,9 @@ SaffronCity_Text_Sign:
 
 SaffronCity_Text_GymSign:
 	.string "SAFFRON CITY\n"
-	.string "POKéMON GYM\l"
+	.string "POKÉMON GYM\l"
 	.string "LEADER: SABRINA\p"
-	.string "The Master of Psychic POKéMON!$"
+	.string "The Master of Psychic POKÉMON!$"
 
 SaffronCity_Text_FightingDojoSign:
 	.string "Everyone Welcome!\n"
